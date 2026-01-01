@@ -1,0 +1,3 @@
+Easy=77
+Medium=196
+Hard=92
