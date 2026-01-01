@@ -13,8 +13,7 @@ This project was built as a focused personal game-dev sprint and fully shipped w
 
 👉 Gameplay video (embedded below)
 
-<!-- Paste your GitHub-uploaded MP4 link here -->
-<!-- Example: https://user-images.githubusercontent.com/12345678/FallingBlocks.mp4 -->
+https://github.com/nursultan-metin-patli/pygame-falling-blocks/blob/main/assets/Falling%20Blocks%20Final%20Video.mp4
 
 ---
 
